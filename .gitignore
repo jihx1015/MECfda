@@ -1,0 +1,6 @@
+/MD5
+/build/
+/inst/doc/
+.Rbuildignore
+.Rproj.user/
+MECfda.Rproj
