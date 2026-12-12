@@ -1,6 +1,13 @@
 /MD5
 /build/
 /inst/doc/
-.Rbuildignore
 .Rproj.user/
 MECfda.Rproj
+.Rhistory
+.RData
+.Renviron
+/*.Rcheck/
+/MECfda_*.tar.gz
+/MECfda_*.zip
+/scratch/
+/artifacts/

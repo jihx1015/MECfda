@@ -1,0 +1,9 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^[.]Renviron$
+^README[.]md$
+^PROJECT_STATUS[.]md$
+^AGENTS[.]md$
+^dev$
+^scratch$
+^artifacts$
