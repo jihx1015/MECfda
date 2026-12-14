@@ -1,7 +1,7 @@
 Package: MECfda
 Type: Package
 Title: Scalar-on-Function Regression with Measurement Error Correction 
-Version: 0.3.0
+Version: 0.3.1
 Authors@R: c(
     person(given = "Heyang",   family = "Ji",                role = c("aut","cre","ctb","dtc"), email = "jihx1015@outlook.com", comment = c(ORCID = "0009-0001-7494-7227")),
     person(given = "Ufuk",     family = "Beyaztas",          role = c("aut","ctb","rev"), email = "ufuk.beyaztas@marmara.edu.tr", comment = c(ORCID = "0000-0002-5208-4950")),
